@@ -1,0 +1,71 @@
+{
+  "title": "Weltweiter Solarzubau pro Jahr in Gigawatt (DC), 2016 bis 2026 (2026 Prognose)",
+  "description": "Neu installierte Solarleistung weltweit pro Jahr laut BloombergNEF, Stand November 2026. 2026 sinkt der Zubau auf voraussichtlich 556 GW nach 655 GW im Jahr 2025, laut BNEF der erste Rückgang seit einem Jahrzehnt. Erstellt für die LinkedIn-Kachel zum News-Update von cleantech.ing am 08.12.2026 (Solardelle).",
+  "tags": [
+    "solar",
+    "zubau",
+    "bloombergnef",
+    "weltweit",
+    "prognose"
+  ],
+  "source": {
+    "name": "BloombergNEF",
+    "url": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
+    "import_type": "manual"
+  },
+  "license": "Proprietär (BloombergNEF); Werte aus öffentlich publiziertem Chart, Zitatnutzung",
+  "created_at": "2026-12-08",
+  "columns": {
+    "jahr": {
+      "name": "jahr",
+      "description": "Kalenderjahr"
+    },
+    "zubau_gw_dc": {
+      "name": "zubau_gw_dc",
+      "unit": "Gigawatt (Gleichstrom-Modulleistung)",
+      "unit_symbol": "GW",
+      "aggregation_method": "sum",
+      "description": "Im Jahr weltweit neu installierte Solarleistung"
+    },
+    "prognose": {
+      "name": "prognose",
+      "description": "true, wenn der Wert eine BNEF-Prognose ist"
+    }
+  },
+  "status": "active",
+  "data_period": {
+    "start": "2016",
+    "end": "2026",
+    "granularity": "annual"
+  },
+  "provenance": {
+    "original_source": {
+      "name": "BloombergNEF, Chart 'New build solar PV capacity, historical and forecast' (4Q 2026)",
+      "url": "https://www.pv-tech.org/wp-content/uploads/2026/11/image-51.png"
+    },
+    "extraction_method": "manual",
+    "extracted_by": "claude (Datenbeschriftungen des BNEF-Charts abgelesen, 08.12.2026)",
+    "extraction_date": "2026-12-08",
+    "transformations_applied": []
+  },
+  "quality": {
+    "has_nulls": false,
+    "validated": false,
+    "review_notes": "Werte sind die Summenbeschriftungen über den gestapelten Balken des BNEF-Charts im PV-Tech-Artikel vom 30.11.2026 und wurden von einem zweiten Agenten gegen das Bild geprüft. Ältere BNEF-Veröffentlichungen nennen für einzelne Jahre abweichende Werte (z. B. 2022: 268 GW, 2024: 599 GW); diese Reihe ist der Stand November 2026. Andere Quellen (IEA, IRENA) zählen teils in AC und kommen auf kleinere Zahlen.",
+    "known_issues": [
+      "2026 ist Prognose (BNEF, November 2026)",
+      "BNEF revidiert historische Werte zwischen Ausgaben"
+    ]
+  },
+  "freshness": {
+    "data_as_of": "2026-11-30",
+    "source_checked": "2026-12-08"
+  },
+  "keywords": [
+    "Solarzubau",
+    "Photovoltaik",
+    "BloombergNEF",
+    "Solardelle",
+    "China"
+  ]
+}

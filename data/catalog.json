@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-23T19:18:17.397852+00:00",
-  "total_datasets": 65,
+  "generated_at": "2026-12-08T00:13:52.350220+00:00",
+  "total_datasets": 66,
   "datasets": [
     {
       "csv_path": "data/2024-12/power-mix-germany-daily.csv",
@@ -2037,6 +2037,37 @@
       "thematic_name": null,
       "year_month": "2026-11",
       "filename": "uk-fahrkosten-pence-pro-meile-diesel-benziner-e-auto-2026.csv",
+      "has_metadata": true,
+      "freshness_score": null,
+      "freshness_status": null,
+      "freshness_indicator": null,
+      "data_as_of": null,
+      "source_reliability": null,
+      "days_since_check": null,
+      "warning": null
+    },
+    {
+      "csv_path": "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+      "metadata_path": "data/2026-12/bnef-solarzubau-weltweit-2016-2026.meta.json",
+      "title": "Weltweiter Solarzubau pro Jahr in Gigawatt (DC), 2016 bis 2026 (2026 Prognose)",
+      "description": "Neu installierte Solarleistung weltweit pro Jahr laut BloombergNEF, Stand November 2026. 2026 sinkt der Zubau auf voraussichtlich 556 GW nach 655 GW im Jahr 2025, laut BNEF der erste Rückgang seit einem Jahrzehnt. Erstellt für die LinkedIn-Kachel zum News-Update von cleantech.ing am 08.12.2026 (Solardelle).",
+      "source": {
+        "name": "BloombergNEF",
+        "url": "https://www.pv-tech.org/bloombergnef-global-solar-market-entered-unprecedented-slump-2026/",
+        "import_type": "manual"
+      },
+      "tags": [
+        "solar",
+        "zubau",
+        "bloombergnef",
+        "weltweit",
+        "prognose"
+      ],
+      "license": "Proprietär (BloombergNEF); Werte aus öffentlich publiziertem Chart, Zitatnutzung",
+      "created_at": "2026-12-08",
+      "thematic_name": null,
+      "year_month": "2026-12",
+      "filename": "bnef-solarzubau-weltweit-2016-2026.csv",
       "has_metadata": true,
       "freshness_score": null,
       "freshness_status": null,
