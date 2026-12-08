@@ -76,6 +76,9 @@
   "bip": [
     "data/2025-12/stahlindustrie-deutschland-anteil-am-bip-2014-2023.csv"
   ],
+  "bloombergnef": [
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+  ],
   "bnef": [
     "data/2026-05/charts/bnef-global-energy-storage-additions-2015-2036.csv"
   ],
@@ -554,6 +557,9 @@
   "productivity": [
     "data/2026-02/energy/die-schere-solar-kapazitat-vs-jobs-weltweit-2012-2.csv"
   ],
+  "prognose": [
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+  ],
   "propulsion-mix": [
     "data/2026-05/batterieschiffe-antriebsmix-2025.csv"
   ],
@@ -602,7 +608,8 @@
     "data/2026-07/trumps-rollback-solar-haelt-windkraft-an-land.csv",
     "data/2026-08/eeg-einspeiseverguetung-vs-marktwert-solar-2012-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
-    "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv"
+    "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
   ],
   "spain": [
     "data/2026-05/electricity-prices/spain-s-electricity-among-europe-s-cheapest.csv"
@@ -659,6 +666,9 @@
   "wachstum": [
     "data/2026-10/cleantech-ing-abonnenten-monatlich-2025-2026.csv"
   ],
+  "weltweit": [
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+  ],
   "wholesale-power": [
     "data/2026-05/electricity-prices/spain-s-electricity-among-europe-s-cheapest.csv"
   ],
@@ -694,6 +704,7 @@
   ],
   "zubau": [
     "data/2025-12/grossbatteriespeicher-deutschland-kumulierte-kapaz.csv",
-    "data/2025-12/photovoltaik-zubau-deutschland-2020-2024.csv"
+    "data/2025-12/photovoltaik-zubau-deutschland-2020-2024.csv",
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
   ]
 }
