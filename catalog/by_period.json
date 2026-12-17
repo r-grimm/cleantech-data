@@ -1107,7 +1107,8 @@
     "data/2026-08/eeg-einspeiseverguetung-vs-marktwert-solar-2012-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2017": [
     "data/2025-12/batteriegrossspeicher-deutschland-jahrlich.csv",
@@ -1126,7 +1127,8 @@
     "data/2026-08/eeg-einspeiseverguetung-vs-marktwert-solar-2012-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2018": [
     "data/2025-12/batteriegrossspeicher-deutschland-jahrlich.csv",
@@ -1150,7 +1152,8 @@
     "data/2026-08/eeg-einspeiseverguetung-vs-marktwert-solar-2012-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2019": [
     "data/2025-12/batteriegrossspeicher-deutschland-jahrlich.csv",
@@ -1175,7 +1178,8 @@
     "data/2026-08/eeg-einspeiseverguetung-vs-marktwert-solar-2012-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2020": [
     "data/2024-12/power-mix-germany-daily.csv",
@@ -1206,7 +1210,8 @@
     "data/2026-08/eeg-einspeiseverguetung-vs-marktwert-solar-2012-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2021": [
     "data/2024-12/power-mix-germany-daily.csv",
@@ -1237,7 +1242,8 @@
     "data/2026-08/eeg-einspeiseverguetung-vs-marktwert-solar-2012-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2022": [
     "data/2024-12/power-mix-germany-daily.csv",
@@ -1268,7 +1274,8 @@
     "data/2026-08/eeg-einspeiseverguetung-vs-marktwert-solar-2012-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2023": [
     "data/2024-12/power-mix-germany-daily.csv",
@@ -1301,7 +1308,8 @@
     "data/2026-10/newsletter-engagement-cleantech-ing-vs-benchmarks-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2024": [
     "data/2024-12/power-mix-germany-daily.csv",
@@ -1333,7 +1341,8 @@
     "data/2026-10/windflaechenziel-2027-erreichungsgrad-bundeslaender.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2025": [
     "data/2025-12/batteriegrossspeicher-deutschland-jahrlich.csv",
@@ -1354,7 +1363,8 @@
     "data/2026-10/newsletter-engagement-cleantech-ing-vs-benchmarks-2026.csv",
     "data/2026-11/oelpreis-solarmodulpreis-index-1975-1975-2025.csv",
     "data/2026-11/oelpreis-solarmodulpreis-real-usd2025-1861-2025.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv"
   ],
   "2026": [
     "data/2026-01/charts/20260125_202754_888999_big-shortfall-in-copper-supply-predicted-to-open-u.csv",
@@ -1370,7 +1380,9 @@
     "data/2026-10/cleantech-ing-leser-organisationsbranchen-2026-10.csv",
     "data/2026-10/newsletter-engagement-cleantech-ing-vs-benchmarks-2026.csv",
     "data/2026-11/uk-fahrkosten-pence-pro-meile-diesel-benziner-e-auto-2026.csv",
-    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv"
+    "data/2026-12/bnef-solarzubau-weltweit-2016-2026.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.csv"
   ],
   "2027": [
     "data/2026-01/charts/20260125_202754_888999_big-shortfall-in-copper-supply-predicted-to-open-u.csv",

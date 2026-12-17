@@ -8,6 +8,10 @@
   "agee-stat": [
     "data/2025-12/photovoltaik-zubau-deutschland-2020-2024.csv"
   ],
+  "agsi": [
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.csv"
+  ],
   "ammonia": [
     "data/2026-03/charts/20260324_120000_000003_low-carbon-ammonia-pipeline-2023-2031.csv"
   ],
@@ -274,7 +278,9 @@
     "data/2025-12/photovoltaik-zubau-deutschland-2020-2024.csv"
   ],
   "eu": [
-    "data/2026-03/zev-heavy-trucks-china-eu.csv"
+    "data/2026-03/zev-heavy-trucks-china-eu.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.csv"
   ],
   "eu-hydrogen-bank": [
     "data/2026-05/europas-h2-markt-2026.csv"
@@ -327,7 +333,13 @@
     "data/2026-05/charts/mercom-corporate-solar-funding-q4-2020-q1-2026.csv"
   ],
   "gas": [
-    "data/2026-06/asien-strom-iea-prognose-vs-real-2018-2025.csv"
+    "data/2026-06/asien-strom-iea-prognose-vs-real-2018-2025.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.csv"
+  ],
+  "gasspeicher": [
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.csv"
   ],
   "generation": [
     "data/2025-12/offshore-wind-capacity-germany-2009-2024.csv"
@@ -660,6 +672,10 @@
   "verivox": [
     "data/2026-05/charts/verivox-strompreise-nominal-real-2021-2026.csv"
   ],
+  "versorgungssicherheit": [
+    "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv",
+    "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.csv"
+  ],
   "vpi": [
     "data/2026-05/charts/verivox-strompreise-nominal-real-2021-2026.csv"
   ],
@@ -695,6 +711,9 @@
     "data/2025-12/batteriegrossspeicher-deutschland-jahrlich.csv",
     "data/2025-12/grossbatteriespeicher-deutschland-kumulierte-kapaz.csv",
     "data/2026-05/batterieschiffe-weltweit-in-betrieb.csv"
+  ],
+  "zeitreihe": [
+    "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.csv"
   ],
   "zero-emission": [
     "data/2026-03/zev-heavy-trucks-china-eu.csv"
