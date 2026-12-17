@@ -1,0 +1,71 @@
+{
+  "title": "Füllstand der EU-Gasspeicher am 14. Dezember: 2026 im Vergleich zu Vorjahr, Tiefstwert und Durchschnitt 2016–2025",
+  "description": "Füllstand der EU-Gasspeicher (EU-Aggregat, Gastag 14.12.) in Prozent: 2026 mit 57,2 % gegenüber dem Vorjahr 2025 (69,7 %), dem bisherigen Tiefstwert 2021 (60,1 %) und dem Durchschnitt 2016–2025 (77,4 %). Datengrundlage des Balkencharts in der Gute-Links-Sonderausgabe von cleantech.ing am 18.12.2026.",
+  "tags": [
+    "gas",
+    "gasspeicher",
+    "eu",
+    "versorgungssicherheit",
+    "agsi"
+  ],
+  "source": {
+    "name": "GIE AGSI+ (Gas Infrastructure Europe, Aggregated Gas Storage Inventory)",
+    "url": "https://agsi.gie.eu/",
+    "import_type": "manual"
+  },
+  "license": "GIE AGSI+ Transparenzdaten, frei abrufbar; Nutzung mit Quellenangabe",
+  "created_at": "2026-12-17",
+  "columns": {
+    "vergleich": {
+      "name": "vergleich",
+      "description": "Vergleichsgröße (Jahr oder Kennzahl über 2016–2025) für den Kalendertag 14. Dezember"
+    },
+    "fuellstand": {
+      "name": "fuellstand",
+      "unit": "Prozent der Arbeitsgaskapazität",
+      "unit_symbol": "%",
+      "aggregation_method": "none",
+      "description": "Füllstand der EU-Gasspeicher am 14. Dezember"
+    }
+  },
+  "status": "active",
+  "data_period": {
+    "start": "2016-12-14",
+    "end": "2026-12-14",
+    "granularity": "single_value"
+  },
+  "provenance": {
+    "original_source": {
+      "name": "GIE AGSI+, EU-Aggregat, Feld Füllstand (full, %)",
+      "url": "https://agsi.gie.eu/"
+    },
+    "extraction_method": "manual",
+    "extracted_by": "claude (aus der Tagesreihe eu-gasspeicher-fuellstand-taeglich-winter-2026, Zeile 2026-12-14)",
+    "extraction_date": "2026-12-17",
+    "transformations_applied": [
+      "Zeile 2026-12-14 der Tagesreihe ausgewählt",
+      "Höchstwert 2016–2025 (90,45 %) für den Chart weggelassen"
+    ]
+  },
+  "quality": {
+    "has_nulls": false,
+    "validated": false,
+    "review_notes": "Werte aus der Tagesreihe (Abruf GIE AGSI+ am 16.12.2026). Dass 2021 mit 60,1 % der bisherige Tiefstwert für den 14.12. seit Beginn der Aufzeichnung 2011 ist, stammt aus den Recherche-Notizen der Ausgabe; die Tagesreihe selbst deckt nur 2016–2025 ab.",
+    "known_issues": [
+      "AGSI+ revidiert einzelne Tageswerte nachträglich leicht",
+      "Stand Gastag 14.12.2026, nicht der neueste Wert"
+    ]
+  },
+  "freshness": {
+    "data_as_of": "2026-12-14",
+    "source_checked": "2026-12-16"
+  },
+  "keywords": [
+    "Gasspeicher",
+    "Füllstand",
+    "Erdgas",
+    "Winter",
+    "Versorgungssicherheit",
+    "AGSI"
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "title": "Füllstand der EU-Gasspeicher täglich, 1. Oktober bis 14. Dezember 2026, mit Spanne und Mittel 2016–2025",
+  "description": "Täglicher Füllstand der EU-Gasspeicher (EU-Aggregat) in Prozent vom 1.10. bis 14.12.2026, dazu je Kalendertag Minimum, Maximum und Mittel der Jahre 2016–2025 sowie der Wert des Vorjahres 2025. 2026 liegt an jedem Tag unter dem Minimum 2016–2025. Quelle der Charts zur Gute-Links-Sonderausgabe von cleantech.ing am 18.12.2026.",
+  "tags": [
+    "gas",
+    "gasspeicher",
+    "eu",
+    "versorgungssicherheit",
+    "agsi",
+    "zeitreihe"
+  ],
+  "source": {
+    "name": "GIE AGSI+ (Gas Infrastructure Europe, Aggregated Gas Storage Inventory)",
+    "url": "https://agsi.gie.eu/",
+    "import_type": "manual"
+  },
+  "license": "GIE AGSI+ Transparenzdaten, frei abrufbar; Nutzung mit Quellenangabe",
+  "created_at": "2026-12-17",
+  "columns": {
+    "date": {
+      "name": "date",
+      "description": "Gastag (ISO-Datum)"
+    },
+    "fill_2026": {
+      "name": "fill_2026",
+      "unit": "Prozent der Arbeitsgaskapazität",
+      "unit_symbol": "%",
+      "aggregation_method": "none",
+      "description": "Füllstand 2026"
+    },
+    "min_2016_2025": {
+      "name": "min_2016_2025",
+      "unit": "Prozent der Arbeitsgaskapazität",
+      "unit_symbol": "%",
+      "aggregation_method": "none",
+      "description": "Niedrigster Füllstand am selben Kalendertag in den Jahren 2016–2025"
+    },
+    "max_2016_2025": {
+      "name": "max_2016_2025",
+      "unit": "Prozent der Arbeitsgaskapazität",
+      "unit_symbol": "%",
+      "aggregation_method": "none",
+      "description": "Höchster Füllstand am selben Kalendertag in den Jahren 2016–2025"
+    },
+    "mean_2016_2025": {
+      "name": "mean_2016_2025",
+      "unit": "Prozent der Arbeitsgaskapazität",
+      "unit_symbol": "%",
+      "aggregation_method": "mean",
+      "description": "Mittlerer Füllstand am selben Kalendertag in den Jahren 2016–2025"
+    },
+    "fill_2025": {
+      "name": "fill_2025",
+      "unit": "Prozent der Arbeitsgaskapazität",
+      "unit_symbol": "%",
+      "aggregation_method": "none",
+      "description": "Füllstand am selben Kalendertag 2025"
+    }
+  },
+  "status": "active",
+  "data_period": {
+    "start": "2026-10-01",
+    "end": "2026-12-14",
+    "granularity": "daily"
+  },
+  "provenance": {
+    "original_source": {
+      "name": "GIE AGSI+, EU-Aggregat, Feld Füllstand (full, %)",
+      "url": "https://agsi.gie.eu/"
+    },
+    "extraction_method": "manual",
+    "extracted_by": "claude (Abruf und Kennzahlen je Kalendertag in der Ausgabe-Session am 16.12.2026)",
+    "extraction_date": "2026-12-16",
+    "transformations_applied": [
+      "Minimum, Maximum und Mittel je Kalendertag über die Jahre 2016–2025 berechnet",
+      "Auf 1.10. bis 14.12.2026 begrenzt (danach lag zum Abruf noch kein Wert 2026 vor)"
+    ]
+  },
+  "quality": {
+    "has_nulls": false,
+    "validated": false,
+    "review_notes": "Abrufweg am 16.12.2026 nicht dokumentiert (die AGSI-API verlangt einen Schlüssel). Der Wert 14.12.2026 (57,16 %) und der Vorjahreswert (69,73 %) stimmen mit den Recherche-Notizen der Ausgabe überein.",
+    "known_issues": [
+      "AGSI+ revidiert einzelne Tageswerte nachträglich leicht"
+    ]
+  },
+  "freshness": {
+    "data_as_of": "2026-12-14",
+    "source_checked": "2026-12-16"
+  },
+  "keywords": [
+    "Gasspeicher",
+    "Füllstand",
+    "Erdgas",
+    "Winter",
+    "Versorgungssicherheit",
+    "AGSI"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T00:14:06.616302+00:00",
-  "total_datasets": 66,
+  "generated_at": "2026-12-17T19:08:16.828707+00:00",
+  "total_datasets": 69,
   "datasets": [
     {
       "csv_path": "data/2024-12/power-mix-germany-daily.csv",
@@ -1818,6 +1818,39 @@
       "warning": null
     },
     {
+      "csv_path": "data/2026-10/cleantech-ing-abonnenten-monatlich-2024-2026.csv",
+      "metadata_path": "data/2026-10/cleantech-ing-abonnenten-monatlich-2024-2026.meta.json",
+      "title": "cleantech.ing Newsletter: aktive Abonnements je Monatsende seit Start auf Beehiiv, März 2024 bis September 2026",
+      "description": "Zahl der aktiven Abonnements (Free und zahlend) des Newsletters cleantech.ing zum jeweiligen Monatsende seit dem ersten Beehiiv-Monat (März 2024: 6) bis September 2026 (7.009). Der Tagesstand vom 25.10.2026 (6.993) ist seit Media Kit Version 1.2 nicht mehr enthalten (ein Datumsstand: Zahlen vom 07.10.2026). Quelle ist die Beehiiv-Abonnentenhistorie (MCP-Tool get_subscriber_history, time_period all_time, Zeitzone Europe/Berlin), abgerufen am 25.10.2026. Erstellt für den Chart 'Wachstum seit Start' im Media Kit cleantech.ing (Oktober 2026).",
+      "source": {
+        "name": "Beehiiv (Publikation cleantech.ing, Subscriber History)",
+        "url": "https://app.beehiiv.com/",
+        "import_type": "api"
+      },
+      "tags": [
+        "cleantech-ing",
+        "newsletter",
+        "abonnenten",
+        "wachstum",
+        "beehiiv",
+        "media-kit",
+        "zeitreihe"
+      ],
+      "license": "Eigene Betriebsdaten cleantech.ing, Aggregat ohne Personenbezug",
+      "created_at": "2026-10-25",
+      "thematic_name": null,
+      "year_month": "2026-10",
+      "filename": "cleantech-ing-abonnenten-monatlich-2024-2026.csv",
+      "has_metadata": true,
+      "freshness_score": null,
+      "freshness_status": null,
+      "freshness_indicator": null,
+      "data_as_of": null,
+      "source_reliability": null,
+      "days_since_check": null,
+      "warning": null
+    },
+    {
       "csv_path": "data/2026-10/cleantech-ing-abonnenten-monatlich-2025-2026.csv",
       "metadata_path": "data/2026-10/cleantech-ing-abonnenten-monatlich-2025-2026.meta.json",
       "title": "cleantech.ing Newsletter: aktive Abonnements je Monatsende, Oktober 2025 bis Oktober 2026",
@@ -2068,6 +2101,69 @@
       "thematic_name": null,
       "year_month": "2026-12",
       "filename": "bnef-solarzubau-weltweit-2016-2026.csv",
+      "has_metadata": true,
+      "freshness_score": null,
+      "freshness_status": null,
+      "freshness_indicator": null,
+      "data_as_of": null,
+      "source_reliability": null,
+      "days_since_check": null,
+      "warning": null
+    },
+    {
+      "csv_path": "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.csv",
+      "metadata_path": "data/2026-12/eu-gasspeicher-fuellstand-14-dezember-vergleich.meta.json",
+      "title": "Füllstand der EU-Gasspeicher am 14. Dezember: 2026 im Vergleich zu Vorjahr, Tiefstwert und Durchschnitt 2016–2025",
+      "description": "Füllstand der EU-Gasspeicher (EU-Aggregat, Gastag 14.12.) in Prozent: 2026 mit 57,2 % gegenüber dem Vorjahr 2025 (69,7 %), dem bisherigen Tiefstwert 2021 (60,1 %) und dem Durchschnitt 2016–2025 (77,4 %). Datengrundlage des Balkencharts in der Gute-Links-Sonderausgabe von cleantech.ing am 18.12.2026.",
+      "source": {
+        "name": "GIE AGSI+ (Gas Infrastructure Europe, Aggregated Gas Storage Inventory)",
+        "url": "https://agsi.gie.eu/",
+        "import_type": "manual"
+      },
+      "tags": [
+        "gas",
+        "gasspeicher",
+        "eu",
+        "versorgungssicherheit",
+        "agsi"
+      ],
+      "license": "GIE AGSI+ Transparenzdaten, frei abrufbar; Nutzung mit Quellenangabe",
+      "created_at": "2026-12-17",
+      "thematic_name": null,
+      "year_month": "2026-12",
+      "filename": "eu-gasspeicher-fuellstand-14-dezember-vergleich.csv",
+      "has_metadata": true,
+      "freshness_score": null,
+      "freshness_status": null,
+      "freshness_indicator": null,
+      "data_as_of": null,
+      "source_reliability": null,
+      "days_since_check": null,
+      "warning": null
+    },
+    {
+      "csv_path": "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.csv",
+      "metadata_path": "data/2026-12/eu-gasspeicher-fuellstand-taeglich-winter-2026.meta.json",
+      "title": "Füllstand der EU-Gasspeicher täglich, 1. Oktober bis 14. Dezember 2026, mit Spanne und Mittel 2016–2025",
+      "description": "Täglicher Füllstand der EU-Gasspeicher (EU-Aggregat) in Prozent vom 1.10. bis 14.12.2026, dazu je Kalendertag Minimum, Maximum und Mittel der Jahre 2016–2025 sowie der Wert des Vorjahres 2025. 2026 liegt an jedem Tag unter dem Minimum 2016–2025. Quelle der Charts zur Gute-Links-Sonderausgabe von cleantech.ing am 18.12.2026.",
+      "source": {
+        "name": "GIE AGSI+ (Gas Infrastructure Europe, Aggregated Gas Storage Inventory)",
+        "url": "https://agsi.gie.eu/",
+        "import_type": "manual"
+      },
+      "tags": [
+        "gas",
+        "gasspeicher",
+        "eu",
+        "versorgungssicherheit",
+        "agsi",
+        "zeitreihe"
+      ],
+      "license": "GIE AGSI+ Transparenzdaten, frei abrufbar; Nutzung mit Quellenangabe",
+      "created_at": "2026-12-17",
+      "thematic_name": null,
+      "year_month": "2026-12",
+      "filename": "eu-gasspeicher-fuellstand-taeglich-winter-2026.csv",
       "has_metadata": true,
       "freshness_score": null,
       "freshness_status": null,
